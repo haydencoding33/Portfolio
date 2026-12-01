@@ -25,16 +25,15 @@ projectButtons.forEach(button => {
                 bookmarkManagerDiv.style.display = 'none';
                 bookmarkManagerDiv.ariaHidden = 'true';
                 return;
-            } else {
-                projectDivs.forEach(div => {
-                    if (div.id !== 'bookmark-manager-div') {
-                        div.style.display = 'none';
-                        div.ariaHidden = 'true';
-                    }
-                });
-                bookmarkManagerDiv.style.display = 'flex';
-                bookmarkManagerDiv.ariaHidden = 'false';
             }
+            projectDivs.forEach(div => {
+                if (div.id !== 'bookmark-manager-div') {
+                    div.style.display = 'none';
+                    div.ariaHidden = 'true';
+                }
+            });
+            bookmarkManagerDiv.style.display = 'flex';
+            bookmarkManagerDiv.ariaHidden = 'false';
         } else if (button.id === 'complaint-form-button') {
             if (complaintFormDiv.style.display === 'flex') {
                 complaintFormDiv.style.display = 'none';
@@ -42,8 +41,10 @@ projectButtons.forEach(button => {
                 return;
             }
             projectDivs.forEach(div => {
-                div.style.display = 'none';
-                div.ariaHidden = 'true';
+                if (div.id !== 'complaint-form-div') {
+                    div.style.display = 'none';
+                    div.ariaHidden = 'true';
+                }
             });
             complaintFormDiv.style.display = 'flex';
             complaintFormDiv.ariaHidden = 'false';
@@ -54,8 +55,10 @@ projectButtons.forEach(button => {
                 return;
             }
             projectDivs.forEach(div => {
-                div.style.display = 'none';
-                div.ariaHidden = 'true';
+                if (div.id !== 'forum-leaderboard-div') {
+                    div.style.display = 'none';
+                    div.ariaHidden = 'true';
+                }
             });
             forumLeaderboardDiv.style.display = 'flex';
             forumLeaderboardDiv.ariaHidden = 'false';
