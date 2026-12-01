@@ -1,6 +1,6 @@
 /* eslint-disable no-undef */
 const projectButtons = document.querySelectorAll(".projects-button");
-const projectsDivs = document.querySelectorAll(".projects-div");
+const projectDivs = document.querySelectorAll(".project-div");
 const bookmarkManagerDiv = document.getElementById("bookmark-manager-div");
 const complaintFormDiv = document.getElementById("complaint-form-div");
 const forumLeaderboardDiv = document.getElementById("forum-leaderboard-div");
@@ -26,7 +26,7 @@ projectButtons.forEach(button => {
                 bookmarkManagerDiv.ariaHidden = 'true';
                 return;
             } else {
-                projectsDivs.forEach(div => {
+                projectDivs.forEach(div => {
                     if (div.id !== 'bookmark-manager-div') {
                         div.style.display = 'none';
                         div.ariaHidden = 'true';
@@ -41,7 +41,7 @@ projectButtons.forEach(button => {
                 complaintFormDiv.ariaHidden = 'true';
                 return;
             }
-            projectsDivs.forEach(div => {
+            projectDivs.forEach(div => {
                 div.style.display = 'none';
                 div.ariaHidden = 'true';
             });
@@ -53,7 +53,7 @@ projectButtons.forEach(button => {
                 forumLeaderboardDiv.ariaHidden = 'true';
                 return;
             }
-            projectsDivs.forEach(div => {
+            projectDivs.forEach(div => {
                 div.style.display = 'none';
                 div.ariaHidden = 'true';
             });
