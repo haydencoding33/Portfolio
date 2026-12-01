@@ -1,11 +1,13 @@
 /* eslint-disable no-undef */
 const projectButtons = document.querySelectorAll(".projects-button");
+const projectsDivs = document.querySelectorAll(".projects-div");
 const bookmarkManagerDiv = document.getElementById("bookmark-manager-div");
 const complaintFormDiv = document.getElementById("complaint-form-div");
 const forumLeaderboardDiv = document.getElementById("forum-leaderboard-div");
 const bookmarkManagerButton = document.getElementById("bookmark-manager-button");
 const complaintFormButton = document.getElementById("complaint-form-button");
 const forumLeaderboardButton = document.getElementById("forum-leaderboard-button");
+
 const scrollToBookmark = () => {
     bookmarkManagerDiv.scrollIntoView({behavior: "smooth"});
 }
@@ -21,39 +23,42 @@ projectButtons.forEach(button => {
         if (button.id === 'bookmark-manager-button') {
             if (bookmarkManagerDiv.style.display === 'flex') {
                 bookmarkManagerDiv.style.display = 'none';
-                bookmarkManagerDiv.ariaHidden === 'true';
+                bookmarkManagerDiv.ariaHidden = 'true';
                 return;
+            } else {
+                projectsDivs.forEach(div => {
+                    if (div.id !== 'bookmark-manager-div') {
+                        div.style.display = 'none';
+                        div.ariaHidden = 'true';
+                    }
+                });
+                bookmarkManagerDiv.style.display = 'flex';
+                bookmarkManagerDiv.ariaHidden = 'false';
             }
-            complaintFormDiv.style.display = 'none';
-            forumLeaderboardDiv.style.display = 'none';
-            bookmarkManagerDiv.style.display = 'flex';
-            complaintFormDiv.ariaHidden === 'true';
-            forumLeaderboardDiv.ariaHidden === 'true';
-            bookmarkManagerDiv.ariaHidden === 'false';
         } else if (button.id === 'complaint-form-button') {
             if (complaintFormDiv.style.display === 'flex') {
                 complaintFormDiv.style.display = 'none';
-                complaintFormDiv.ariaHidden === 'true';
+                complaintFormDiv.ariaHidden = 'true';
                 return;
             }
-            bookmarkManagerDiv.style.display = 'none';
-            forumLeaderboardDiv.style.display = 'none';
+            projectsDivs.forEach(div => {
+                div.style.display = 'none';
+                div.ariaHidden = 'true';
+            });
             complaintFormDiv.style.display = 'flex';
-            complaintFormDiv.ariaHidden === 'false';
-            forumLeaderboardDiv.ariaHidden === 'true';
-            bookmarkManagerDiv.ariaHidden === 'true';
+            complaintFormDiv.ariaHidden = 'false';
         } else if (button.id === 'forum-leaderboard-button') {
             if (forumLeaderboardDiv.style.display === 'flex') {
                 forumLeaderboardDiv.style.display = 'none';
-                forumLeaderboardDiv.ariaHidden === 'true';
+                forumLeaderboardDiv.ariaHidden = 'true';
                 return;
             }
-            complaintFormDiv.style.display = 'none';
-            bookmarkManagerDiv.style.display = 'none';
+            projectsDivs.forEach(div => {
+                div.style.display = 'none';
+                div.ariaHidden = 'true';
+            });
             forumLeaderboardDiv.style.display = 'flex';
-            complaintFormDiv.ariaHidden === 'true';
-            forumLeaderboardDiv.ariaHidden === 'false';
-            bookmarkManagerDiv.ariaHidden === 'true';
+            forumLeaderboardDiv.ariaHidden = 'false';
         }
     });
 });
