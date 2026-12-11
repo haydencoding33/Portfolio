@@ -1,0 +1,330 @@
+/* Default */
+
+*, ::before, ::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    background: repeating-linear-gradient(white, rgb(231, 230, 230) 25%, rgb(231, 230, 230) 25%, white 50%);
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+nav {
+    background-color: black;
+    flex-direction: row;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    gap: .25rem;
+    padding: .5rem;
+}
+
+nav a {
+    color: white;
+    font-size: .8em;
+    text-decoration: none;
+}
+
+.zoom:hover {
+    transition: transform .2s;
+    transform: scale(1.1);
+}
+
+header img {
+    max-height: 90vh;
+}
+
+h1 {
+    top: 10%;
+    position: absolute;
+    color: white;
+    font-size: 1.5em;
+}
+
+h2 {
+    position: absolute;
+    top: 14%;
+    color: white;
+    font-size: 1.5em;
+}
+
+/* Sections */
+
+h3 {
+    border: 2px solid black;
+    width: fit-content;
+    border-radius: 5px;
+    padding: .25rem;
+    margin: 2rem 0;
+    max-width: 80%;
+}
+
+section {
+    text-align: center;
+}
+
+p {
+    width: 80%;
+    margin: .5rem;
+}
+
+a:not(nav a) {
+    text-decoration: none;
+    color: black;
+    margin: .25rem;
+    width: fit-content;
+}
+
+a:hover:not(nav a) {
+    text-decoration: underline;
+}
+
+/* Services */
+
+#services ul {
+    list-style-type: none;
+    gap: .5rem;
+}
+
+/* Projects */
+
+button {
+    width: 80%;
+    margin: .25rem;
+    cursor: pointer;
+    border: none;
+    height: 13rem;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#button-div img {
+    border: 2px solid;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.zoom-img:hover {
+    border-radius: 5px;
+    transition: transform .2s;
+    transform: scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
+
+.project-div {
+    animation: appear .75s linear;
+}
+
+.project-div p {
+    margin: 1rem;
+}
+
+.project-div p:first-of-type {
+    margin-top: 2rem;
+}
+
+.project-div img {
+    width: 75%;  
+    border-radius: 5px;
+    height: 10rem;
+}
+
+#bookmark-manager-div img {
+    margin: .25rem;
+}
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Contact */
+
+#contact a {
+    word-break: break-word;
+}
+
+@media (min-width: 350px) {
+    nav a {
+        font-size: 1.2em;
+    }
+
+    h1 {
+        font-size: 2.25em;
+        top: 18%;
+    }
+
+    h2 {
+        font-size: 2.25em;
+        top: 25%;
+    }
+
+    h3 {
+        margin: 2.5rem 0;
+    }
+
+    section {
+        font-size: 1.5rem;
+    }
+
+    #services a {       
+        margin: .5rem;
+    }
+
+    #button-div {
+        width: 95%;
+        flex-direction: row;
+    }
+
+    button {
+        height: 10rem;
+    }
+
+    .project-div img {
+        width: 80%;
+        height: 13rem;
+    }
+
+    .project-div p:first-of-type {
+        margin-top: 2.5rem;
+    }
+
+    #bookmark-manager-div div {
+        flex-direction: row;
+    }
+
+    #bookmark-manager-div img {
+        width: 40%;
+    }
+}
+
+@media (min-width: 600px) {
+    nav a {
+        font-size: 1.6em;
+    }
+
+    h1 {
+        font-size: 3em;
+        top: 25%;
+    }
+
+    h2 {
+        font-size: 3em;
+        top: 35%;
+    }
+
+    h3 {
+        margin: 3rem 0;
+    }
+
+    section {
+        font-size: 1.75rem;
+    }
+
+    #services a {
+        margin: 1rem;
+    }
+
+    #services ul {
+        margin-top: 1rem;
+        width: 90%;
+        gap: 1rem;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    button {
+        height: 15rem;
+    }
+
+    .project-div img {
+        width: 70%;
+        height: 16rem;
+    }
+
+    .project-div p:first-of-type {
+        margin-top: 3rem;
+    }
+
+    #bookmark-manager-div img {
+        width: 35%;
+        height: 15rem;
+    }
+}
+
+@media (min-width: 900px) {
+    nav a {
+        font-size: 2em;
+    }
+
+    h1 {
+        font-size: 4em;
+        top: 40%;
+    }
+
+    h2 {
+        font-size: 4em;
+        top: 50%;
+    }
+
+    h3 {
+        margin: 4rem 0;
+    }
+
+    section {
+        width: 70%;
+        font-size: 2.5rem;
+    }
+
+    #services a {
+        margin-bottom: 3rem;
+    }
+
+    #services ul {
+        gap: 1.25rem;
+    }
+
+    #projects p {
+        margin-bottom: 1rem;
+    }
+
+    button {
+        height: 20rem;
+    }
+
+    .project-div img {
+        width: 60%;
+        height: 22rem;
+        margin: 1rem;
+    }
+
+    .project-div p:first-of-type {
+        margin-top: 4rem;
+    }
+
+    #bookmark-manager-div img {
+        width: 35%;
+        height: 22rem;
+    }
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <link href="styles.css" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta keywords="HTML, CSS, JavaScript, Portfolio, Hayden, Frontend, Developer, SEO, Accessibility, Tailwind, Typescript, coding">
+        <meta author="Hayden D">
+        <meta description="Hayden D's Portfolio. Hayden is a freelance Frontend Developer with experience coding with HTML, CSS, Javascript, React, Typescript and Tailwind CSS.">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hayden's Portfolio</title>
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <a href="#about" class="zoom">About</a>
+                <a href="#services" class="zoom">Services</a>
+                <a href="#projects" class="zoom">Projects</a>
+                <a href="#contact" class="zoom">Contact</a>
+            </nav>
+            <img 
+                src="screenshots/mountainsScreenshot.jpg" 
+                alt="Photo of an alpine mountain range."
+            >
+            <h1>Hello, I'm Hayden</h1>
+            <h2>Frontend Developer</h2>
+        </header>
+
+        <main>
+            <section id="about">
+            <h3 class="section-title">About</h3>
+                <p>
+                    I am a Frontend developer based in the United States. I have three website development certificates for Responsive Web Design, JavaScript, and Front-end Libraries.
+                </p>
+            </section>
+
+            <section id="services">
+                <h3 class="section-title">Services</h3>
+                <a 
+                    href="https://www.freecodecamp.org/haydencoding" 
+                    target="_blank">
+                    See my certificates here
+                </a>
+                <ul>
+                    <li>Responsive Web Design</li>
+                    <li>HTML</li>
+                    <li>Website Development</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Accessibility</li>
+                    <li>Tailwind CSS</li>
+                    <li>React.js</li>
+                    <li>TypeScript</li>
+                    <li>SEO</li>
+                </ul>
+            </section>
+
+            <section id="projects">
+                <h3 class="section-title">Projects</h3>
+                <p>Click on a project for a more detailed look:</p>
+                <div id="button-div">
+                    <button id="bookmark-manager-button">
+                        <img
+                            src="screenshots/bookmarkMangerHomeScreenshot.png"
+                            class="zoom-img"
+                            alt="Screenshot of the Bookmark Manager project homescreen."
+                        >
+                    </button>
+                    <button id="complaint-form-button">
+                        <img 
+                            src="screenshots/complaintFormInteractivityScreenshot.png"
+                            class="zoom-img"
+                            alt="Screenshot of the Complaint Form project."
+                        >
+                    </button>
+                    <button id="forum-leaderboard-button">
+                        <img 
+                            src="screenshots/forumLeaderboard.png" 
+                            class="zoom-img"
+                            alt="Screenshot of the Forum Leaderboard project."
+                        >
+                    </button>
+                </div>
+                <div id="bookmark-manager-div" class="hidden project-div" aria-hidden="true">
+                    <p>
+                        I have created a fully customized and functional bookmark managing app. I used HTML, CSS and JavaScript to create a webpage used to get, set and edit items in local storage using buttons.
+                    </p>
+                    <div>
+                        <img 
+                            src="screenshots/bookmarkManagerAddBookmarkScreenshot.png" 
+                            alt="Screenshot of the add bookmark section of the Bookmark Manager project."
+                        >
+                        <img  
+                            src="screenshots/bookmarkManagerManageBookmarksScreenshot.png" 
+                            alt="Screenshot of the manage bookmarks section of the Bookmark Manager project."
+                        >
+                    </div>
+                    <p>The add bookmark and manage bookmarks sections of the Bookmark Manager.</p>
+                    <a 
+                        href="https://github.com/haydencoding333/bookmarkManager" 
+                        target="_blank">
+                        The code used for this project can be found here
+                    </a>
+                </div>
+                <div id="complaint-form-div" class="hidden project-div" aria-hidden="true">
+                    <p>
+                        I have created a stylized and interactive customer complaint form using HTML, CSS and JavaScript. The form uses Regular Expressions to higlight inputs, indicating if the given field has been filled out correctly.
+                    </p>
+                    <img 
+                        src="screenshots/complaintFormSuccess.png" 
+                        alt="Screenshot of the successful submission alert for the Complaint Form project."
+                    >
+                    <p>Alert displayed upon successful completion.</p>
+                    <a
+                        href="https://github.com/haydencoding333/complaintForm" 
+                        target="_blank">
+                        The code used for this project can be found here
+                    </a>
+                </div>
+                <div id="forum-leaderboard-div" class="hidden project-div" aria-hidden="true">
+                    <p>
+                        I have created an interactive Forum Leaderboard using HTML, CSS, JavaScript and the help of freeCodeCamp. The project shows the latest topics from the forum, as well as other information about topics.
+                    </p>
+                    <img 
+                        src="screenshots/forumLeaderboard2.png" 
+                        width="400" 
+                        alt="Screenshot of more topics posted on the forum.">
+                    <p>
+                        This project uses extensive JavaScript code to fetch data on the topic's title, the avatars of the users who have interacted with the post, and the number of replies to the post. The project uses functions to determine the individual topic's category, views, and to calculate when the topic was last interacted with.
+                    </p>
+                    <a
+                        href="https://github.com/haydencoding33/forumLeaderboard" 
+                        target="_blank">
+                        The code used for this project can be found here
+                    </a>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h3 class="section-title">Contact</h3>
+                <p>Email me:
+                    <a
+                        href="mailto:haydencoding33@proton.me" 
+                        target="_blank">
+                        haydencoding33@proton.me
+                    </a>
+                </p>
+                <p>Message me on 
+                    <a 
+                        href="https://www.linkedin.com/in/hayden-a-673571441/?isSelfProfile=true" 
+                        target="_blank">
+                        LinkedIn
+                    </a>
+                </p>
+                <p>Message me on 
+                    <a 
+                        href="https://github.com/haydencoding33" 
+                        target="_blank">
+                        Github
+                    </a>
+                </p>
+                <h3>
+                    Thank you for taking the time to view my portfolio. I hope to hear from you soon!
+                </h3>
+            </section>
+
+        <script src="script.js"></script>
+        </main>
+    </body>
+</html>
