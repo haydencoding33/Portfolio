@@ -125,15 +125,19 @@ button {
 }
 
 .project-div {
+    padding: 0;
+    margin: 0;
     animation: appear .75s linear;
+}
+
+.project-div h3 {
+    border: none;
+    margin: 2rem 0 0 0;
+    padding: 0;
 }
 
 .project-div p {
     margin: 1rem;
-}
-
-.project-div p:first-of-type {
-    margin-top: 2rem;
 }
 
 .project-div img {
@@ -201,13 +205,13 @@ button {
         height: 10rem;
     }
 
+    .project-div h3 {
+        margin: 2.5rem 0 0 0;
+    }
+
     .project-div img {
         width: 80%;
         height: 13rem;
-    }
-
-    .project-div p:first-of-type {
-        margin-top: 2.5rem;
     }
 
     #bookmark-manager-panel div {
@@ -258,14 +262,14 @@ button {
         height: 15rem;
     }
 
+    .project-div h3 {
+        margin: 3rem 0 0 0;
+    }
+    
     .project-div img {
         width: 70%;
         margin: 2%;
         height: 16rem;
-    }
-
-    .project-div p:first-of-type {
-        margin-top: 3rem;
     }
 
     #bookmark-manager-panel img {
@@ -307,6 +311,10 @@ button {
         gap: 1.25rem;
     }
 
+    .project-div h3 {
+        margin: 4rem 0 1rem 0;
+    }
+
     #projects p {
         margin-bottom: 1rem;
     }
@@ -319,10 +327,6 @@ button {
         width: 60%;
         height: 22rem;
         margin: 1rem;
-    }
-
-    .project-div p:first-of-type {
-        margin-top: 4rem;
     }
 
     #bookmark-manager-panel img {
