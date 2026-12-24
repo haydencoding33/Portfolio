@@ -2,21 +2,16 @@ const tabs = document.querySelectorAll('[role="tab"]');
 const panels = document.querySelectorAll('[role="tabpanel"]');
 
 tabs.forEach(tab => {
-  tab.addEventListener("click", () => {
-    const associatedPanel = tab.getAttribute("aria-controls");
-    const panel = document.getElementById(associatedPanel);
+    tab.addEventListener("click", () => {
+        tabs.forEach(t => t.setAttribute("aria-hidden", "true"));
+        panels.forEach(p => p.hidden = true);
+        panels.forEach(p => p.style.display = "none");
 
-    tabs.forEach(t => t.setAttribute("aria-selected", "false"));
-    panels.forEach(p => p.hidden = true);
-    panels.forEach(p => p.style.display = "none");
-
-    tab.setAttribute("aria-selected", "true");
-    if (panel.hidden) {
+        tab.setAttribute("aria-hidden", "false");
+        const associatedPanel = tab.getAttribute("aria-controls");
+        const panel = document.getElementById(associatedPanel);
         panel.hidden = false;
-    }
-    if (panel.style.display !== "flex") {
         panel.style.display = "flex";
-    }
-    panel.scrollIntoView(true);
-  });
+        panel.scrollIntoView(true);
+    });
 });
