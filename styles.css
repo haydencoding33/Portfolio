@@ -324,6 +324,7 @@ button {
 
     #bookmark-manager-panel img {
         width: 35%;
+        margin: 2%;
         height: 22rem;
     }
 }
