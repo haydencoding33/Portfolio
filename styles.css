@@ -125,7 +125,6 @@ button {
 }
 
 .project-div {
-    display: none;
     animation: appear .75s linear;
 }
 
@@ -141,6 +140,10 @@ button {
     width: 75%;  
     border-radius: 5px;
     height: 10rem;
+}
+
+#complaint-form-panel, #forum-leaderboard-panel {
+    display: none;
 }
 
 #bookmark-manager-panel img {
