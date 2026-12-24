@@ -12,6 +12,7 @@
     </head>
 
     <body>
+
         <header>
             <nav>
                 <a href="#about" class="zoom">About</a>
@@ -61,7 +62,7 @@
                 <p>Click on a project for a more detailed look:</p>
                 <div id="button-div" role="tablist" aria-labelledby="projects-title">
                     <button 
-                        aria-selected="true"
+                        aria-selected="false"
                         role="tab"
                         aria-controls="bookmark-manager-panel"
                         id="bookmark-manager-tab">
@@ -95,6 +96,7 @@
                     </button>
                 </div>
                 <div 
+                    hidden
                     class="project-div"
                     aria-labelledy="bookmark-manager-tab"
                     role="tabpanel"
@@ -121,7 +123,6 @@
                     </a>
                 </div>
                 <div 
-                    hidden
                     class="project-div"
                     aria-labelledy="complaint-form-tab"
                     role="tabpanel"
