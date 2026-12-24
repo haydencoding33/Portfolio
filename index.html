@@ -57,24 +57,36 @@
             </section>
 
             <section id="projects">
-                <h3 class="section-title">Projects</h3>
+                <h3 class="section-title" id="projects-title">Projects</h3>
                 <p>Click on a project for a more detailed look:</p>
-                <div id="button-div">
-                    <button id="bookmark-manager-button">
+                <div id="button-div" role="tablist" aria-labelledby="projects-title">
+                    <button 
+                        aria-selected="true"
+                        role="tab"
+                        aria-controls="bookmark-manager-panel"
+                        id="bookmark-manager-tab">
                         <img
                             src="screenshots/bookmarkMangerHomeScreenshot.png"
                             class="zoom-img"
                             alt="Screenshot of the Bookmark Manager project homescreen."
                         >
                     </button>
-                    <button id="complaint-form-button">
+                    <button     
+                        aria-selected="false"
+                        role="tab"
+                        aria-controls="complaint-form-panel"
+                        id="complaint-form-tab">
                         <img 
                             src="screenshots/complaintFormInteractivityScreenshot.png"
                             class="zoom-img"
                             alt="Screenshot of the Complaint Form project."
                         >
                     </button>
-                    <button id="forum-leaderboard-button">
+                    <button 
+                        aria-selected="false"
+                        role="tab"
+                        aria-controls="forum-leaderboard-panel"
+                        id="forum-leaderboard-tab">
                         <img 
                             src="screenshots/forumLeaderboard.png" 
                             class="zoom-img"
@@ -82,7 +94,12 @@
                         >
                     </button>
                 </div>
-                <div id="bookmark-manager-div" class="hidden project-div" aria-hidden="true">
+                <div 
+                    class="project-div"
+                    aria-labelledy="bookmark-manager-tab"
+                    role="tabpanel"
+                    id="bookmark-manager-panel"
+                >
                     <p>
                         I have created a fully customized and functional bookmark managing app. I used HTML, CSS and JavaScript to create a webpage used to get, set and edit items in local storage using buttons.
                     </p>
@@ -103,7 +120,13 @@
                         The code used for this project can be found here
                     </a>
                 </div>
-                <div id="complaint-form-div" class="hidden project-div" aria-hidden="true">
+                <div 
+                    hidden
+                    class="project-div"
+                    aria-labelledy="complaint-form-tab"
+                    role="tabpanel"
+                    id="complaint-form-panel"
+                >
                     <p>
                         I have created a stylized and interactive customer complaint form using HTML, CSS and JavaScript. The form uses Regular Expressions to higlight inputs, indicating if the given field has been filled out correctly.
                     </p>
@@ -118,7 +141,13 @@
                         The code used for this project can be found here
                     </a>
                 </div>
-                <div id="forum-leaderboard-div" class="hidden project-div" aria-hidden="true">
+                <div 
+                    hidden
+                    class="project-div"
+                    aria-labelledy="forum-leaderboard-tab"
+                    role="tabpanel"
+                    id="forum-leaderboard-panel" 
+                >
                     <p>
                         I have created an interactive Forum Leaderboard using HTML, CSS, JavaScript and the help of freeCodeCamp. The project shows the latest topics from the forum, as well as other information about topics.
                     </p>
